@@ -8,4 +8,3 @@ public class ThepeakmodClient implements ClientModInitializer {
 
     }
 }
-
